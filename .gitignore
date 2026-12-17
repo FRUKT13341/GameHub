@@ -1,0 +1,3 @@
+﻿# Player's own game saves (not shared between developers)
+games/**/records.json
+
