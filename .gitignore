@@ -1,3 +1,6 @@
 ﻿# Player's own game saves (not shared between developers)
 games/**/records.json
+# Generated audio caches (synthesized by the game on demand)
+games/**/tracks/*-backing-v*.wav
+games/**/tracks/*-preview-v*.wav
 
