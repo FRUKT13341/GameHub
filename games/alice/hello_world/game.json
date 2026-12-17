@@ -1,0 +1,13 @@
+{
+  "id": "hello_world",
+  "name": "Hello World",
+  "version": "1.0.0",
+  "author": "alice",
+  "description": "Пример игры для проверки лаунчера: выводит приветствие в консоль и завершается. Показывает, как лаунчер запускает внешний Python, пишет лог и считает запуски.",
+  "entry": "main.py",
+  "icon": "icon.png",
+  "args": ["--demo"],
+  "env": {
+    "GAMEHUB_DEMO": "1"
+  }
+}
