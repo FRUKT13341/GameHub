@@ -1,0 +1,10 @@
+﻿{
+  "id": "medieval-shop",
+  "name": "medieval-shop",
+  "version": "1.0.0",
+  "author": "FRUKT13341",
+  "description": "Моя первая игра для GameHub.",
+  "entry": "medieval-shop.py",
+  "args": [],
+  "env": {}
+}

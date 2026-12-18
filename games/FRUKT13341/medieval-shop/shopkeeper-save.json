@@ -1,0 +1,22 @@
+{
+ "money": 260,
+ "rating": 0.0,
+ "table_inv": 4,
+ "desk_inv": 1,
+ "expanded": false,
+ "offer_bought": false,
+ "player": [
+  800.0,
+  700.0
+ ],
+ "furniture": [],
+ "crates": [
+  {
+   "product": "bread",
+   "qty": 12,
+   "x": 724.0,
+   "y": 984.0
+  }
+ ],
+ "orders": []
+}
